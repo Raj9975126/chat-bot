@@ -5,7 +5,7 @@ import { Bot, Sparkles, Loader2, Sparkle, Settings, AlertTriangle, Send, User, W
 import './App.css';
 
 export default function App() {
-  // --- UI State ---
+  const [showSettings, setShowSettings] = useState(false);
   // Ensure token survives page refreshes via LocalStorage
   const [apiKey, setApiKey] = useState(() => {
     return localStorage.getItem('hf_token') || '';
